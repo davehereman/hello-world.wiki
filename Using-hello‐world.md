@@ -1,1 +1,0 @@
-hello-world does not contain functionality. Therefore, you don't need to know much about how to use it. Simply review these pages in the Wiki, and read the README.md file in the repository.
