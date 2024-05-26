@@ -1,0 +1,1 @@
+Think of this page as the user guide. It includes a link back to the home page.
